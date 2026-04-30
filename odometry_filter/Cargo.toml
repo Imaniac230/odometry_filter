@@ -1,0 +1,25 @@
+[package]
+name = "odometry_filter"
+version = "0.0.1"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[[bin]]
+name = "static_odometry_node"
+path = "src/static_odometry_node.rs"
+
+[[bin]]
+name = "static_odometry_async_node"
+path = "src/static_odometry_async_node.rs"
+
+[dependencies]
+anyhow = { version = "1", features = ["backtrace"] }
+tokio = { version = "1", features = ["full"] }
+
+rclrs = { version = "0.7" }
+rosidl_runtime_rs = { version = "0.6" }
+builtin_interfaces = { version = "*" }
+sensor_msgs = { version = "*" }
+nav_msgs = { version = "*" }
+rcl_interfaces = { version = "*" }
